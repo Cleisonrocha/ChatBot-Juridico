@@ -1,0 +1,46 @@
+# Arquivos de Bytecode e Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.$py.class
+
+# distribuições do Python
+*.egg-info/
+*.egg
+dist/
+build/
+wheels/
+*.tar.gz
+*.whl
+
+# Ambiente Virtual do Python
+venv/
+.venv/
+env/
+.env/
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos de Log
+*.log
+logs/
+
+# Arquivos de configuração de ambiente e credenciais
+# NUNCA envie credenciais ou segredos para o repositório
+.env
+
+# Documentos baixados ou gerados
+# Adicionado com base no seu script que baixa arquivos do S3
+vector_store/
+dados_extraidos/
+arquivo_baixado.zip
+
+# Arquivos de configuração para teste na internet
+
+ngrok
+ngrok-v3-stable-linux-amd64.tgz
+ngrok.yaml

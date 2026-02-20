@@ -1,0 +1,21 @@
+# Frameworks e Servidor
+fastapi
+uvicorn[standard]
+
+# AWS e LangChain
+boto3
+langchain
+langchain-aws
+langchain-core
+langchain-community
+
+# Banco de Vetores
+chromadb
+langchain-chroma
+
+# Utilitários
+python-telegram-bot
+pypdf
+watchtower
+python-dotenv
+tiktoken
